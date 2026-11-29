@@ -1,5 +1,6 @@
--- Review only. Do not execute until the DDL is approved.
--- SQL Server 2025 supports the native json type; text relationship files use RawPayloadText.
+USE OnlineCourseDW;
+GO
+
 SET ANSI_NULLS ON;
 SET QUOTED_IDENTIFIER ON;
 GO

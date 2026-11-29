@@ -31,12 +31,12 @@ video_tracker_component = components.declare_component("video_tracker", path=str
 # ==============================================================================
 # 2. CẤU HÌNH KẾT NỐI CƠ SỞ DỮ LIỆU
 # ==============================================================================
-SERVER = os.getenv("SQL_SERVER", "172.17.89.76,1433")
+SERVER = os.getenv("SQL_SERVER", "172.17.89.76,1433")  # Thay đổi theo host:port của SQL Server
 OLTP_DB = os.getenv("OLTP_DATABASE", "OnlineCourseOLTP")
 DW_DB = os.getenv("SQL_DATABASE", "OnlineCourseDW")
 DRIVER = os.getenv("SQL_DRIVER", "ODBC Driver 17 for SQL Server")
-SQL_USERNAME = os.getenv("SQL_USERNAME", "sa")
-SQL_PASSWORD = os.getenv("SQL_PASSWORD", "Linhmit2005@")
+SQL_USERNAME = os.getenv("SQL_USERNAME", "<Tai khoan cua ban>")  # Thay đổi theo username của SQL Server
+SQL_PASSWORD = os.getenv("SQL_PASSWORD", "<Mat khau cua ban>")  # Thay đổi theo password của SQL Server
 
 
 def get_conn(db_name=OLTP_DB):

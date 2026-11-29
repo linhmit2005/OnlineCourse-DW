@@ -10,12 +10,12 @@ import pyodbc
 # =============================================================================
 # 1. CẤU HÌNH KẾT NỐI SQL SERVER & ĐƯỜNG DẪN
 # =============================================================================
-SERVER = os.getenv("SQL_SERVER", "172.17.89.76,1433")
+SERVER = os.getenv("SQL_SERVER", "172.17.89.76,1433")  # Thay đổi theo host:port của SQL Server
 SERVER = os.getenv("SQL_SERVER", "host.docker.internal,1433")
 DATABASE = os.getenv("SQL_DATABASE", "OnlineCourseDW")
 DRIVER = "ODBC Driver 18 for SQL Server" if "ODBC Driver 18 for SQL Server" in pyodbc.drivers() else "ODBC Driver 17 for SQL Server"
-SQL_USERNAME = os.getenv("SQL_USERNAME", "sa")
-SQL_PASSWORD = os.getenv("SQL_PASSWORD", "Linhmit2005@")
+SQL_USERNAME = os.getenv("SQL_USERNAME", "<Tai khoan cua ban>")  # Thay đổi theo username của SQL Server
+SQL_PASSWORD = os.getenv("SQL_PASSWORD", "<Mat khau cua ban>")  # Thay đổi theo password của SQL Server
 
 DEFAULT_DAILY_DIR = Path(os.getenv("DAILY_DATA_DIR", r"D:\Môn Kho dữ liệu\BTL - OnlineCourse\OnlineCourseDW\data\raw"))
 DEFAULT_FULL_DIR = Path(os.getenv("RAW_DATA_DIR", r"D:\Môn Kho dữ liệu\BTL - OnlineCourse\OnlineCourseDW\data"))

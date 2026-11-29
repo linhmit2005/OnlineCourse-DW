@@ -1,4 +1,12 @@
--- Review only. Do not execute until the DDL is approved.
+IF DB_ID(N'OnlineCourseDW') IS NULL
+BEGIN
+    CREATE DATABASE OnlineCourseDW;
+END
+GO
+
+USE OnlineCourseDW;
+GO
+
 SET ANSI_NULLS ON;
 SET QUOTED_IDENTIFIER ON;
 GO

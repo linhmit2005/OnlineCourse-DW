@@ -9,8 +9,8 @@ import pyodbc
 SERVER = os.getenv("SQL_SERVER", "host.docker.internal,1433")
 OLTP_DB = os.getenv("OLTP_DATABASE", "OnlineCourseOLTP")
 DRIVER = "ODBC Driver 18 for SQL Server" if "ODBC Driver 18 for SQL Server" in pyodbc.drivers() else "ODBC Driver 17 for SQL Server"
-SQL_USERNAME = os.getenv("SQL_USERNAME", "sa")
-SQL_PASSWORD = os.getenv("SQL_PASSWORD", "Linhmit2005@")
+SQL_USERNAME = os.getenv("SQL_USERNAME", "<Tai khoan cua ban>")  # Thay đổi theo username của SQL Server
+SQL_PASSWORD = os.getenv("SQL_PASSWORD", "<Mat khau cua ban>")  # Thay đổi theo password của SQL Server
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 BASE_RAW_DIR = PROJECT_ROOT / "OnlineCourseDW" / "data" / "raw"

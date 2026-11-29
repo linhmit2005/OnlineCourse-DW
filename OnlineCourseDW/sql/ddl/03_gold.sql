@@ -1,4 +1,6 @@
--- Review only. Do not execute until the DDL is approved.
+USE OnlineCourseDW;
+GO
+
 SET ANSI_NULLS ON;
 SET QUOTED_IDENTIFIER ON;
 GO

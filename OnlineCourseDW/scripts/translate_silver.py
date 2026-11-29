@@ -12,11 +12,11 @@ from deep_translator import GoogleTranslator
 # ============================================================
 # 1. CẤU HÌNH KẾT NỐI SQL SERVER & CACHE
 # ============================================================
-SERVER = os.getenv("SQL_SERVER", "172.17.89.76,1433")
+SERVER = os.getenv("SQL_SERVER", "172.17.89.76,1433")  # Thay đổi theo host:port của SQL Server
 DATABASE = os.getenv("SQL_DATABASE", "OnlineCourseDW")
 DRIVER = os.getenv("SQL_DRIVER", "ODBC Driver 17 for SQL Server")
-SQL_USERNAME = os.getenv("SQL_USERNAME", "sa")
-SQL_PASSWORD = os.getenv("SQL_PASSWORD", "Linhmit2005@")
+SQL_USERNAME = os.getenv("SQL_USERNAME", "<Tai khoan cua ban>")  # Thay đổi theo username của SQL Server
+SQL_PASSWORD = os.getenv("SQL_PASSWORD", "<Mat khau cua ban>")  # Thay đổi theo password của SQL Server
 
 CACHE_FILE = Path(__file__).resolve().parent / "translation_cache.json"
 CJK_REGEX = re.compile(r'[\u4e00-\u9fff]')

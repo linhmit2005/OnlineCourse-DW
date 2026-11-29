@@ -1,22 +1,6 @@
 USE OnlineCourseDW;
 GO
 
-/* =============================================================================
-   gold.usp_Transform_Silver_To_Gold  (Bản chuẩn cho vận hành tự động / Airflow)
-
-   Mỗi lần chạy xử lý MỘT BatchId (Idempotent - chạy lại an toàn):
-     - Batch Reference (vd REF_2020): nạp Dim + Bridge
-         DimUser (SCD2 + tự nâng cấp Inferred Member tại chỗ),
-         DimTeacher (SCD2), DimCourse, DimSchool, DimField, DimResource,
-         DimProblem, BridgeCourseTeacher/School/Field/Resource/Problem
-     - Batch Event (vd batch_2020-10-05): nạp DimDate, Inferred Member (nếu
-       Event đến trước Reference), FactEnrollment, FactProblemSubmission,
-       FactVideoSegment.
-
-   Cách gọi:
-     EXEC gold.usp_Transform_Silver_To_Gold @BatchId = N'REF_2020';
-     EXEC gold.usp_Transform_Silver_To_Gold @BatchId = N'batch_2020-10-05';
-   ============================================================================= */
 SET ANSI_NULLS ON;
 SET QUOTED_IDENTIFIER ON;
 GO
@@ -79,9 +63,8 @@ BEGIN
             CREATE TABLE #SrcUser
             (
                 UserId        NVARCHAR(64)  NOT NULL PRIMARY KEY,
-                UserName      NVARCHAR(256) NULL,   -- hiển thị: Latinh nếu có, không thì chữ Trung
-                Gender        SMALLINT      NULL,
-                SchoolText    NVARCHAR(512) NULL,   -- hiển thị: Latinh nếu có, không thì chữ Trung
+                UserName      NVARCHAR(256) NULL,   
+                SchoolText    NVARCHAR(512) NULL,   
                 YearOfBirth   SMALLINT      NULL,
                 AttributeHash BINARY(32)    NOT NULL -- băm trên giá trị GỐC
             );
@@ -606,43 +589,5 @@ END;
 GO
 
 
--- ================================================================
--- 2. Thực thi cho tất cả các batch đã Succeeded
-USE OnlineCourseDW;
-GO
 
-DECLARE @BatchId NVARCHAR(64);
-
-DECLARE gold_cur CURSOR LOCAL FAST_FORWARD FOR
-    SELECT BatchId
-    FROM ctl.Batch
-    WHERE Status = N'Succeeded'
-    ORDER BY
-        CASE WHEN BatchType = N'Reference' THEN 0 ELSE 1 END,
-        ISNULL(BatchMonth, CAST('1900-01-01' AS DATE)),
-        BatchId;
-
-OPEN gold_cur;
-FETCH NEXT FROM gold_cur INTO @BatchId;
-
-WHILE @@FETCH_STATUS = 0
-BEGIN
-    PRINT N'[GOLD] Đang xử lý batch: ' + @BatchId;
-    EXEC gold.usp_Transform_Silver_To_Gold @BatchId = @BatchId;
-    FETCH NEXT FROM gold_cur INTO @BatchId;
-END;
-
-CLOSE gold_cur;
-DEALLOCATE gold_cur;
-
--- Đối chiếu số dòng sau khi nạp xong lịch sử
-SELECT N'gold.DimCourse (tên thật)'  AS CheckItem, COUNT_BIG(*) AS Cnt FROM gold.DimCourse WHERE CourseName <> N'[Chưa cập nhật khóa học]'
-UNION ALL SELECT N'gold.DimCourse (chưa cập nhật)', COUNT_BIG(*) FROM gold.DimCourse WHERE CourseName = N'[Chưa cập nhật khóa học]'
-UNION ALL SELECT N'gold.DimUser (tên thật)',        COUNT_BIG(*) FROM gold.DimUser   WHERE IsCurrent = 1 AND UserName <> N'[Chưa cập nhật hồ sơ]'
-UNION ALL SELECT N'gold.DimUser (chưa cập nhật)',   COUNT_BIG(*) FROM gold.DimUser   WHERE IsCurrent = 1 AND UserName = N'[Chưa cập nhật hồ sơ]'
-UNION ALL SELECT N'gold.FactEnrollment',            COUNT_BIG(*) FROM gold.FactEnrollment
-UNION ALL SELECT N'gold.FactVideoSegment',          COUNT_BIG(*) FROM gold.FactVideoSegment
-UNION ALL SELECT N'gold.FactProblemSubmission',     COUNT_BIG(*) FROM gold.FactProblemSubmission
-UNION ALL SELECT N'dq.RejectRecord (Silver)',       COUNT_BIG(*) FROM dq.RejectRecord WHERE LayerName = N'Silver';
-GO
 

@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import shutil
 import tempfile
 from collections import Counter, defaultdict
@@ -31,16 +30,17 @@ REFERENCE_FILES = (
 class BatchWriter:
     def __init__(self, root: Path) -> None:
         self.root = root
-        self.handles: dict[Path, TextIO] = {}
+        self.handles: dict[tuple[str, str], TextIO] = {}
         self.counts: dict[str, Counter[str]] = defaultdict(Counter)
 
     def write(self, month: str, filename: str, record: dict[str, Any]) -> None:
-        path = self.root / f"batch_{month}" / filename
-        handle = self.handles.get(path)
+        key = (month, filename)
+        handle = self.handles.get(key)
         if handle is None:
+            path = self.root / f"batch_{month}" / filename
             path.parent.mkdir(parents=True, exist_ok=True)
             handle = path.open("w", encoding="utf-8", newline="\n")
-            self.handles[path] = handle
+            self.handles[key] = handle
         handle.write(json.dumps(record, ensure_ascii=False, separators=(",", ":")))
         handle.write("\n")
         self.counts[month][filename] += 1
@@ -173,14 +173,10 @@ def build_batches(source_dir: Path, output_dir: Path) -> dict[str, Any]:
     output_dir = output_dir.resolve()
     if not source_dir.is_dir():
         raise NotADirectoryError(source_dir)
-    if output_dir == source_dir or source_dir in output_dir.parents:
-        raise ValueError("output directory must not be inside the source directory")
-    if output_dir.exists():
-        raise FileExistsError(f"output directory already exists: {output_dir}")
 
-    output_dir.parent.mkdir(parents=True, exist_ok=True)
+    output_dir.mkdir(parents=True, exist_ok=True)
     temporary_dir = Path(
-        tempfile.mkdtemp(prefix=".monthly-batches-", dir=output_dir.parent)
+        tempfile.mkdtemp(prefix=".monthly-batches-", dir=output_dir)
     )
     try:
         reference = temporary_dir / "reference"
@@ -257,7 +253,16 @@ def build_batches(source_dir: Path, output_dir: Path) -> dict[str, Any]:
             json.dump(manifest, manifest_file, ensure_ascii=False, indent=2)
             manifest_file.write("\n")
 
-        os.replace(temporary_dir, output_dir)
+        for item in temporary_dir.iterdir():
+            target = output_dir / item.name
+            if target.exists():
+                if target.is_dir():
+                    shutil.rmtree(target)
+                else:
+                    target.unlink()
+            shutil.move(str(item), str(target))
+
+        temporary_dir.rmdir()
         return manifest
     except BaseException:
         if temporary_dir.exists():
@@ -266,11 +271,12 @@ def build_batches(source_dir: Path, output_dir: Path) -> dict[str, Any]:
 
 
 def main() -> None:
+    default_raw = Path(__file__).resolve().parent.parent / "data" / "raw"
     parser = argparse.ArgumentParser(
         description="Create immutable-source monthly JSONL batches."
     )
-    parser.add_argument("--source", type=Path, default=Path("data/raw"))
-    parser.add_argument("--output", type=Path, default=Path("data/landing/pending"))
+    parser.add_argument("--source", type=Path, default=default_raw)
+    parser.add_argument("--output", type=Path, default=default_raw)
     args = parser.parse_args()
 
     manifest = build_batches(args.source, args.output)

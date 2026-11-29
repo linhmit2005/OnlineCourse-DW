@@ -1,19 +1,6 @@
 USE OnlineCourseDW;
 GO
 
-/* =============================================================================
-   silver.usp_Transform_Bronze_To_Silver  (Bản Full DQ & Chuẩn hóa - Đã sửa BIN2 & ISJSON)
-
-   Cách dùng: mỗi lần chạy xử lý MỘT BatchId (Idempotent - chạy lại an toàn).
-     - Batch Reference: nạp UserProfile, Course, Teacher, School, CourseField,
-       CourseTeacher, CourseSchool, CourseResource(+Title), ExerciseProblem,
-       VideoIdCcid.
-     - Batch Event: nạp Enrollment, ProblemSubmission, VideoSegment.
-     - Mọi bản ghi vi phạm DQ không thể chuẩn hóa sẽ được cách ly vào dq.RejectRecord.
-
-   EXEC silver.usp_Transform_Bronze_To_Silver @BatchId = N'REF_2020';
-   EXEC silver.usp_Transform_Bronze_To_Silver @BatchId = N'batch_2020-05';
-   ============================================================================= */
 CREATE OR ALTER PROCEDURE silver.usp_Transform_Bronze_To_Silver
     @BatchId NVARCHAR(64)
 AS
@@ -794,32 +781,4 @@ END;
 GO
 
 
-/* =============================================================================
-   CHẠY TOÀN BỘ LỊCH SỬ TỪ BRONZE -> SILVER
-   (Chạy riêng từng khối: 1. Bronze -> Silver; 2. Dịch Python; 3. Silver -> Gold)
-   ============================================================================= */
-DECLARE @BatchId NVARCHAR(64);
-
-DECLARE silver_cur CURSOR LOCAL FAST_FORWARD FOR
-    SELECT BatchId
-    FROM ctl.Batch
-    WHERE Status = N'Succeeded'
-    ORDER BY
-        CASE WHEN BatchType = N'Reference' THEN 0 ELSE 1 END,
-        ISNULL(BatchMonth, CAST('1900-01-01' AS DATE)),
-        BatchId;
-
-OPEN silver_cur;
-FETCH NEXT FROM silver_cur INTO @BatchId;
-
-WHILE @@FETCH_STATUS = 0
-BEGIN
-    PRINT N'[SILVER] Đang xử lý batch: ' + @BatchId;
-    EXEC silver.usp_Transform_Bronze_To_Silver @BatchId = @BatchId;
-    FETCH NEXT FROM silver_cur INTO @BatchId;
-END;
-
-CLOSE silver_cur;
-DEALLOCATE silver_cur;
-GO
 
