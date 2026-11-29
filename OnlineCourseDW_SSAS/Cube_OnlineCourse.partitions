@@ -1,0 +1,165 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="99bc84e8-0134-4099-91ff-06a627924b31" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Cube_OnlineCourse</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Fact Video Segment</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="a0d86914-847c-4a15-b579-f185b454979e">
+          <ID>Fact Video Segment</ID>
+          <Name>Fact Video Segment</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="4477321a-53c4-4819-903f-8dcf56b13542">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_FactVideoSegment</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Problem Submission</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="0dc0ee6f-944c-4563-b393-a7180db5b64c">
+          <ID>Fact Problem Submission</ID>
+          <Name>Fact Problem Submission</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="7f672f9d-3ee6-425f-a680-4a2cb8530a17">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_FactProblemSubmission</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Enrollment</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="7d3dfc5c-0c84-4197-b0a1-83952f1af3c6">
+          <ID>Fact Enrollment</ID>
+          <Name>Fact Enrollment</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="9547dd60-0c57-4803-8d23-5d1d9bcad061">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_FactEnrollment</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Bridge Course Field</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="fa827fb5-a6b4-4de7-b9e8-429d33d23b4d">
+          <ID>Bridge Course Field</ID>
+          <Name>Bridge Course Field</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="cb2af624-2ce5-45dc-8dac-3a2941a4f594">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_BridgeCourseField</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Bridge Course Problem</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="de64aaeb-fa82-4937-a9fd-3b6959cfd4d9">
+          <ID>Bridge Course Problem</ID>
+          <Name>Bridge Course Problem</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="d5c6a00f-941b-458d-a257-6ff01e9e68bc">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_BridgeCourseProblem</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Bridge Course Teacher</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="5420ea84-d565-47c1-bb7d-4cc97534e6f3">
+          <ID>Bridge Course Teacher</ID>
+          <Name>Bridge Course Teacher</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="713cbe17-cf4b-40d6-a57c-73fb11536b46">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_BridgeCourseTeacher</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Bridge Course School</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="ce2d38a8-8fd8-484f-b9b6-c76200361f62">
+          <ID>Bridge Course School</ID>
+          <Name>Bridge Course School</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="8ad4b109-bd8d-4c06-9fb7-e6eec573a303">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_BridgeCourseSchool</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Bridge Course Resource</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="6490e0fe-4f12-403b-8198-9286cbe4aa2d">
+          <ID>Bridge Course Resource</ID>
+          <Name>Bridge Course Resource</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="4555f7c6-1100-40b9-89f0-cf426f079bb3">
+            <DataSourceViewID>DSV_OnlineCourse</DataSourceViewID>
+            <TableID>gold_BridgeCourseResource</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

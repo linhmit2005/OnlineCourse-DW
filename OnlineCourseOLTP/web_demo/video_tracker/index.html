@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { margin: 0; font-family: sans-serif; background: transparent; }
+    video { width: 100%; border-radius: 8px; background: #1e293b; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    .status-bar {
+      margin-top: 8px; padding: 8px 12px; border-radius: 6px;
+      background: #f0f2f6; font-size: 13px; color: #31333F;
+      display: flex; justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="mockCanvas" width="640" height="360" style="display:none;"></canvas>
+  <video id="player" controls playsinline></video>
+
+  <div class="status-bar">
+    <span id="state-text">⏸️ Sẵn sàng — Bấm Play, tua hoặc đổi tốc độ để ghi log tự động</span>
+    <span id="speed-text">Tốc độ: <b>1.0x</b></span>
+  </div>
+
+  <script>
+    function sendToStreamlit(type, data) {
+      window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type: type }, data), "*");
+    }
+
+    // Tạo luồng video trực tiếp từ Canvas (100% Offline, không bao giờ lỗi mạng/CORS)
+    const canvas = document.getElementById("mockCanvas");
+    const ctx = canvas.getContext("2d");
+    const video = document.getElementById("player");
+    let frame = 0;
+
+    setInterval(() => {
+      ctx.fillStyle = "#0f172a";
+      ctx.fillRect(0, 0, 640, 360);
+
+      // Thanh tiến trình chuyển động
+      const barW = (frame % 600) / 600 * 560;
+      ctx.fillStyle = "#38bdf8";
+      ctx.fillRect(40, 260, barW, 14);
+      ctx.strokeStyle = "#475569";
+      ctx.strokeRect(40, 260, 560, 14);
+
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "bold 24px sans-serif";
+      ctx.fillText("MOOC Lecture Video Player (Demo)", 40, 90);
+
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "18px sans-serif";
+      ctx.fillText("Clickstream Tracking Active: Play / Pause / Seek / Speed", 40, 135);
+
+      ctx.fillStyle = "#34d399";
+      ctx.font = "bold 20px monospace";
+      ctx.fillText(`Elapsed Time: ${video.currentTime.toFixed(1)}s  |  Speed: ${video.playbackRate}x`, 40, 210);
+      frame++;
+    }, 50);
+
+    // Gán stream từ canvas vào thẻ video (hoặc fallback file mp4)
+    if (canvas.captureStream) {
+      video.srcObject = canvas.captureStream(20);
+    } else {
+      video.src = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4";
+    }
+
+    const stateText = document.getElementById("state-text");
+    const speedText = document.getElementById("speed-text");
+
+    let isPlaying = false;
+    let segStart = 0.0;
+    let currentSpeed = 1.0;
+    let eventCounter = 0;
+
+    function flushSegment(reason) {
+      const segEnd = video.currentTime;
+      if (segEnd - segStart >= 0.5) {
+        eventCounter += 1;
+        sendToStreamlit("streamlit:setComponentValue", {
+          value: {
+            event_id: eventCounter,
+            reason: reason,
+            start_point: Number(segStart.toFixed(2)),
+            end_point: Number(segEnd.toFixed(2)),
+            speed: Number(currentSpeed.toFixed(2)),
+            local_start_time: Math.floor(Date.now() / 1000)
+          }
+        });
+      }
+      segStart = segEnd;
+    }
+
+    video.addEventListener("play", () => {
+      isPlaying = true;
+      segStart = video.currentTime;
+      currentSpeed = video.playbackRate;
+      stateText.innerText = `▶️ Đang phát từ giây ${segStart.toFixed(1)}s...`;
+    });
+
+    video.addEventListener("pause", () => {
+      if (isPlaying) {
+        flushSegment("pause");
+        isPlaying = false;
+        stateText.innerText = `⏸️ Đã tạm dừng tại ${video.currentTime.toFixed(1)}s (Đã gửi log!)`;
+      }
+    });
+
+    video.addEventListener("seeking", () => {
+      if (isPlaying) {
+        flushSegment("seek");
+      } else {
+        segStart = video.currentTime;
+      }
+      stateText.innerText = `⏩ Đã tua tới giây ${video.currentTime.toFixed(1)}s`;
+    });
+
+    video.addEventListener("ratechange", () => {
+      if (isPlaying) {
+        flushSegment("speed_change");
+      }
+      currentSpeed = video.playbackRate;
+      speedText.innerHTML = `Tốc độ: <b>${currentSpeed}x</b>`;
+    });
+
+    video.addEventListener("ended", () => {
+      if (isPlaying) {
+        flushSegment("ended");
+        isPlaying = false;
+        stateText.innerText = "✅ Đã xem hết video (Đã gửi log!)";
+      }
+    });
+
+    window.addEventListener("message", (event) => {
+      if (event.data.type === "streamlit:render") {
+        sendToStreamlit("streamlit:setFrameHeight", { height: 420 });
+      }
+    });
+
+    sendToStreamlit("streamlit:componentReady", { apiVersion: 1 });
+  </script>
+</body>
+</html>

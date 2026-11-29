@@ -1,0 +1,22 @@
+# Cấu hình IDE & Cache
+.vscode/
+.pytest_cache/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Dữ liệu thô nặng & Log chạy ELT
+OnlineCourseDW/data/
+OnlineCourseDW/logs/
+*.bak
+*.mdf
+*.ldf
+
+# File build tạm của Visual Studio / SSAS
+OnlineCourseDW_SSAS/.vs/
+OnlineCourseDW_SSAS/bin/
+OnlineCourseDW_SSAS/obj/
+*.user
+*.suo

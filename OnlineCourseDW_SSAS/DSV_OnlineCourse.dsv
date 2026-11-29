@@ -1,0 +1,1107 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="fe9b3620-d39c-438c-a25f-c80ae02f7237" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DSV_OnlineCourse</ID>
+  <Name>DSV_OnlineCourse</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="36" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-5408" scrolltop="1221" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="65" x="25400" y="12531" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="01a300009001b0300100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="BridgeCourseProblem" left="6270" top="17465" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_BridgeCourseProblem" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="BridgeCourseResource" left="15233" top="15801" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_BridgeCourseResource" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="BridgeCourseSchool" left="18580" top="6685" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_BridgeCourseSchool" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="BridgeCourseTeacher" left="24268" top="14826" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_BridgeCourseTeacher" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimCourse" left="18411" top="9516" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00006b0a0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimCourse" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimDate" left="12731" top="6687" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3323" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000fb0c00000a100000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimDate" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimField" left="19088" top="15439" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimField" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimProblem" left="4129" top="15502" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimProblem" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimResource" left="10665" top="15986" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3154" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000520c00006b0a0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimResource" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimSchool" left="18749" top="2394" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="3000" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00003b0d0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimSchool" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimTeacher" left="23980" top="7600" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="3577" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000f90d0000da120000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimTeacher" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimUser" left="5963" top="3896" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="3000" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000072110000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_DimUser" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactEnrollment" left="12548" top="1422" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="3577" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000f90d00000a100000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_FactEnrollment" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactProblemSubmission" left="2108" top="9715" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="4784" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b0120000da120000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_FactProblemSubmission" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactVideoSegment" left="8098" top="9824" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="4106" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e00000a10000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_FactVideoSegment" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="BridgeCourseField" left="18156" top="13172" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="gold_BridgeCourseField" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18247" top="14460" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="1141" height="2723" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseField_Field]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="16" sourceattachpoint="14" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="19088" y="16783" />
+                    <point x="18547" y="16783" />
+                    <point x="18547" y="16364" />
+                    <point x="18556" y="16364" />
+                    <point x="18556" y="14760" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18256" top="11684" logicalid="18" controlid="18" masterid="0" hint1="0" hint2="0" width="955" height="1788" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseField_Course]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="16" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18811" y="12183" />
+                    <point x="18811" y="12677" />
+                    <point x="18556" y="12677" />
+                    <point x="18556" y="13172" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8164" top="7863" logicalid="19" controlid="19" masterid="0" hint1="0" hint2="0" width="3387" height="2261" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactVideoSegment_User]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="12" destid="15" sourceattachpoint="9" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="8563" y="8362" />
+                    <point x="8563" y="8830" />
+                    <point x="11251" y="8830" />
+                    <point x="11251" y="9824" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8201" top="14524" logicalid="20" controlid="20" masterid="0" hint1="0" hint2="0" width="2764" height="3195" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactVideoSegment_Resource]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="15" sourceattachpoint="14" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="10665" y="17319" />
+                    <point x="8501" y="17319" />
+                    <point x="8501" y="14824" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11904" top="9824" logicalid="21" controlid="21" masterid="0" hint1="0" hint2="0" width="1127" height="966" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactVideoSegment_Date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="15" sourceattachpoint="22" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12731" y="10390" />
+                    <point x="12331" y="10390" />
+                    <point x="12331" y="10257" />
+                    <point x="12604" y="10257" />
+                    <point x="12604" y="10124" />
+                    <point x="12204" y="10124" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5850" top="7863" logicalid="22" controlid="22" masterid="0" hint1="0" hint2="0" width="913" height="2152" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactProblemSubmission_User]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="12" destid="14" sourceattachpoint="1" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="6363" y="8362" />
+                    <point x="6363" y="9038" />
+                    <point x="6150" y="9038" />
+                    <point x="6150" y="9715" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4130" top="14241" logicalid="23" controlid="23" masterid="0" hint1="0" hint2="0" width="799" height="1761" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactProblemSubmission_Problem]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="14" sourceattachpoint="0" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="4529" y="15502" />
+                    <point x="4529" y="15022" />
+                    <point x="4500" y="15022" />
+                    <point x="4500" y="14541" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6592" top="8341" logicalid="24" controlid="24" masterid="0" hint1="0" hint2="0" width="6439" height="6287" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactProblemSubmission_Date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="14" sourceattachpoint="16" destattachpoint="35" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12731" y="8740" />
+                    <point x="8768" y="8740" />
+                    <point x="8768" y="14328" />
+                    <point x="6892" y="14328" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12893" top="5228" logicalid="25" controlid="25" masterid="0" hint1="0" hint2="0" width="799" height="1959" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactEnrollment_Date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="13" sourceattachpoint="0" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="13292" y="6687" />
+                    <point x="13292" y="6108" />
+                    <point x="13236" y="6108" />
+                    <point x="13236" y="5528" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8663" top="3725" logicalid="26" controlid="26" masterid="0" hint1="0" hint2="0" width="4185" height="1154" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactEnrollment_User]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="12" destid="13" sourceattachpoint="11" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="8963" y="4479" />
+                    <point x="10783" y="4479" />
+                    <point x="10783" y="4025" />
+                    <point x="12548" y="4025" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15825" top="3175" logicalid="27" controlid="27" masterid="0" hint1="0" hint2="0" width="2886" height="8624" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_FactEnrollment_Course]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="13" sourceattachpoint="16" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18411" y="11399" />
+                    <point x="17381" y="11399" />
+                    <point x="17381" y="3475" />
+                    <point x="16125" y="3475" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="25369" top="11927" logicalid="28" controlid="28" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseTeacher_Teacher]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="11" destid="4" sourceattachpoint="7" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="25768" y="12426" />
+                    <point x="25768" y="14826" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="21111" top="10450" logicalid="29" controlid="29" masterid="0" hint1="0" hint2="0" width="3457" height="5470" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseTeacher_Course]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="4" sourceattachpoint="15" destattachpoint="12" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="21411" y="10849" />
+                    <point x="22924" y="10849" />
+                    <point x="22924" y="15620" />
+                    <point x="24268" y="15620" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18680" top="5282" logicalid="30" controlid="30" masterid="0" hint1="0" hint2="0" width="869" height="1703" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseSchool_School]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="10" destid="3" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="19149" y="5781" />
+                    <point x="19149" y="6233" />
+                    <point x="18980" y="6233" />
+                    <point x="18980" y="6685" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18412" top="7973" logicalid="31" controlid="31" masterid="0" hint1="0" hint2="0" width="868" height="2043" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseSchool_Course]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="0" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18811" y="9516" />
+                    <point x="18811" y="8895" />
+                    <point x="18980" y="8895" />
+                    <point x="18980" y="8273" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="13519" top="15745" logicalid="32" controlid="32" masterid="0" hint1="0" hint2="0" width="2014" height="1424" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseResource_Resource]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="2" sourceattachpoint="13" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="13819" y="16769" />
+                    <point x="14624" y="16769" />
+                    <point x="14624" y="16045" />
+                    <point x="15233" y="16045" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15883" top="11000" logicalid="33" controlid="33" masterid="0" hint1="0" hint2="0" width="2828" height="5101" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseResource_Course]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="2" sourceattachpoint="16" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18411" y="11399" />
+                    <point x="16183" y="11399" />
+                    <point x="16183" y="15801" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8970" top="11550" logicalid="34" controlid="34" masterid="0" hint1="0" hint2="0" width="9741" height="7559" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseProblem_Course]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="1" sourceattachpoint="18" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="18411" y="11949" />
+                    <point x="11246" y="11949" />
+                    <point x="11246" y="18809" />
+                    <point x="9270" y="18809" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6330" top="16591" logicalid="35" controlid="35" masterid="0" hint1="0" hint2="0" width="799" height="1174" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_gold_BridgeCourseProblem_Problem]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="1" sourceattachpoint="9" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="6729" y="17090" />
+                    <point x="6729" y="17277" />
+                    <point x="6670" y="17277" />
+                    <point x="6670" y="17465" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-5408</DiagramViewPortLeft>
+            <DiagramViewPortTop>1221</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>65</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>DS_OnlineCourse</DataSourceID>
+  <Schema>
+    <xs:schema id="DSV_OnlineCourse" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DSV_OnlineCourse" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="9ee75394-957e-468b-87d7-c28f5811c70a">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="gold_BridgeCourseProblem" msprop:design-time-name="81387cf9-d73c-4a39-b5e1-03229bc62ca6" msprop:FriendlyName="BridgeCourseProblem" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="BridgeCourseProblem">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CourseKey" msprop:FriendlyName="CourseKey" msprop:DbColumnName="CourseKey" msprop:design-time-name="ab753b8c-42df-411c-aabc-19e3fae21db3" type="xs:long" />
+                  <xs:element name="ProblemKey" msprop:FriendlyName="ProblemKey" msprop:DbColumnName="ProblemKey" msprop:design-time-name="91285449-c177-40ee-8fd6-c06ffdcedcd6" type="xs:long" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_BridgeCourseResource" msprop:design-time-name="e9dbd21b-20fd-471c-99b7-4fd1b4111d99" msprop:FriendlyName="BridgeCourseResource" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="BridgeCourseResource">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CourseKey" msprop:FriendlyName="CourseKey" msprop:DbColumnName="CourseKey" msprop:design-time-name="755b94db-78c0-419c-a869-9cd36b468b2c" type="xs:long" />
+                  <xs:element name="ResourceKey" msprop:FriendlyName="ResourceKey" msprop:DbColumnName="ResourceKey" msprop:design-time-name="65a3e1e0-403b-4c02-a09a-dddd83312aa7" type="xs:long" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_BridgeCourseSchool" msprop:design-time-name="54e6667c-8ed3-439c-bedf-f5ce72d2c442" msprop:FriendlyName="BridgeCourseSchool" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="BridgeCourseSchool">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CourseKey" msprop:FriendlyName="CourseKey" msprop:DbColumnName="CourseKey" msprop:design-time-name="0985a7d2-4ede-494b-9bee-22cd88be0e0b" type="xs:long" />
+                  <xs:element name="SchoolKey" msprop:FriendlyName="SchoolKey" msprop:DbColumnName="SchoolKey" msprop:design-time-name="6883f297-0ebe-40a8-8fea-664448fb98ee" type="xs:long" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_BridgeCourseTeacher" msprop:design-time-name="24a6341e-a81b-439f-9914-cdcdcedcdb94" msprop:FriendlyName="BridgeCourseTeacher" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="BridgeCourseTeacher">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CourseKey" msprop:FriendlyName="CourseKey" msprop:DbColumnName="CourseKey" msprop:design-time-name="fb1d2138-8176-4a02-85b9-614c7cc7f515" type="xs:long" />
+                  <xs:element name="TeacherKey" msprop:FriendlyName="TeacherKey" msprop:DbColumnName="TeacherKey" msprop:design-time-name="ce538b88-e4e9-417b-a40c-f9050824c937" type="xs:long" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimCourse" msprop:design-time-name="bcaea82d-96da-4638-8adb-8f451c95b9cd" msprop:FriendlyName="DimCourse" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimCourse">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CourseKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="CourseKey" msprop:DbColumnName="CourseKey" msprop:design-time-name="32a00e07-12fe-4051-8778-c1dfa7e8a749" type="xs:long" />
+                  <xs:element name="CourseId" msprop:FriendlyName="CourseId" msprop:DbColumnName="CourseId" msprop:design-time-name="a982b799-3109-45c4-9f74-51b688f74893">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CourseName" msprop:FriendlyName="CourseName" msprop:DbColumnName="CourseName" msprop:design-time-name="309064f5-9605-4e00-b395-cd5114be2d53" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="512" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Prerequisites" msprop:FriendlyName="Prerequisites" msprop:DbColumnName="Prerequisites" msprop:design-time-name="d119dee0-8b1a-4470-9e21-28897b4f3a6d" type="xs:string" minOccurs="0" />
+                  <xs:element name="About" msprop:FriendlyName="About" msprop:DbColumnName="About" msprop:design-time-name="bc2f54e3-544a-4569-a293-c4621bc377be" type="xs:string" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimDate" msprop:design-time-name="52c48760-5c63-42f3-b15b-58e383115e84" msprop:FriendlyName="DimDate" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimDate">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="d887c527-a219-4fae-a42b-e47aa46aec6f" type="xs:int" />
+                  <xs:element name="DateValue" msprop:FriendlyName="DateValue" msprop:DbColumnName="DateValue" msprop:design-time-name="b5e2a630-ed55-47ac-905a-79a0e4def4cc" type="xs:dateTime" />
+                  <xs:element name="CalendarYear" msprop:FriendlyName="CalendarYear" msprop:DbColumnName="CalendarYear" msprop:design-time-name="eca53fe4-2535-4142-a04f-50ba97415350" type="xs:short" />
+                  <xs:element name="CalendarQuarter" msprop:FriendlyName="CalendarQuarter" msprop:DbColumnName="CalendarQuarter" msprop:design-time-name="a41d5561-91e4-4086-b2fb-14fc3525e7c6" type="xs:unsignedByte" />
+                  <xs:element name="CalendarMonth" msprop:FriendlyName="CalendarMonth" msprop:DbColumnName="CalendarMonth" msprop:design-time-name="16caa594-b7b2-4e05-9ed0-492159a794f1" type="xs:unsignedByte" />
+                  <xs:element name="MonthName" msprop:FriendlyName="MonthName" msprop:DbColumnName="MonthName" msprop:design-time-name="d4cdb595-2264-468a-bbe9-a20f73ef3968">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DayOfMonth" msprop:FriendlyName="DayOfMonth" msprop:DbColumnName="DayOfMonth" msprop:design-time-name="98f8d51a-701b-4a2b-a946-99c6dc482f0e" type="xs:unsignedByte" />
+                  <xs:element name="DayOfWeek" msprop:FriendlyName="DayOfWeek" msprop:DbColumnName="DayOfWeek" msprop:design-time-name="3ce048d6-90de-4497-b014-478fc9412ebf" type="xs:unsignedByte" />
+                  <xs:element name="IsWeekend" msprop:FriendlyName="IsWeekend" msprop:DbColumnName="IsWeekend" msprop:design-time-name="7eedbf95-1052-42c0-b7f4-bc72ebf03a08" type="xs:boolean" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimField" msprop:design-time-name="c85266ab-89a0-45f6-9ba7-b90edd443f25" msprop:FriendlyName="DimField" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimField">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FieldKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="FieldKey" msprop:DbColumnName="FieldKey" msprop:design-time-name="b92a1101-f120-4d51-851f-065832948d8e" type="xs:long" />
+                  <xs:element name="FieldName" msprop:FriendlyName="FieldName" msprop:DbColumnName="FieldName" msprop:design-time-name="de811d64-a6c1-42b2-bb97-64bd59a4ab81">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="256" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimProblem" msprop:design-time-name="fe35c3cd-69f8-434f-97c7-969bf1fc167b" msprop:FriendlyName="DimProblem" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimProblem">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProblemKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ProblemKey" msprop:DbColumnName="ProblemKey" msprop:design-time-name="990c9ec7-eea3-47d2-b9df-6f0f7bd5bf4f" type="xs:long" />
+                  <xs:element name="ProblemId" msprop:FriendlyName="ProblemId" msprop:DbColumnName="ProblemId" msprop:design-time-name="6e91f9f6-3baf-4112-b0cb-7194acf9c9b4">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimResource" msprop:design-time-name="96620c64-7e3c-45e8-a585-0201ecb5bed9" msprop:FriendlyName="DimResource" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimResource">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ResourceKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ResourceKey" msprop:DbColumnName="ResourceKey" msprop:design-time-name="2f4a420a-4b20-4050-b2e5-d0ad4b17e6de" type="xs:long" />
+                  <xs:element name="ResourceId" msprop:FriendlyName="ResourceId" msprop:DbColumnName="ResourceId" msprop:design-time-name="c80dffb4-b5d4-4454-b9cf-69ae1b4c7140">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ResourceType" msprop:FriendlyName="ResourceType" msprop:DbColumnName="ResourceType" msprop:design-time-name="80090756-024a-4477-aa8b-509b04e344de">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ResourceName" msprop:FriendlyName="ResourceName" msprop:DbColumnName="ResourceName" msprop:design-time-name="ea459213-afd6-4831-8ca7-98ae520c5734" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1000" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Chapter" msprop:FriendlyName="Chapter" msprop:DbColumnName="Chapter" msprop:design-time-name="26126bef-c687-4266-adfe-4817261afacd" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimSchool" msprop:design-time-name="5a763082-16db-4dbf-94b2-1c6de085d595" msprop:FriendlyName="DimSchool" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimSchool">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="SchoolKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="SchoolKey" msprop:DbColumnName="SchoolKey" msprop:design-time-name="9d057466-35f7-48a7-a728-42f936fcfa8e" type="xs:long" />
+                  <xs:element name="SchoolId" msprop:FriendlyName="SchoolId" msprop:DbColumnName="SchoolId" msprop:design-time-name="25f0ff37-6d20-416d-96af-50cbd24e0fc0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SchoolName" msprop:FriendlyName="SchoolName" msprop:DbColumnName="SchoolName" msprop:design-time-name="4291a4fa-2505-4fa0-8bea-67ef2a1e76e6" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="512" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NameEnglish" msprop:FriendlyName="NameEnglish" msprop:DbColumnName="NameEnglish" msprop:design-time-name="04d41d25-2e15-4b58-aee5-4f09de27e83b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="512" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Sign" msprop:FriendlyName="Sign" msprop:DbColumnName="Sign" msprop:design-time-name="01aa6c45-a6e5-4ab3-87a3-b6ed80f186ce" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="128" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Motto" msprop:FriendlyName="Motto" msprop:DbColumnName="Motto" msprop:design-time-name="0fdbd321-e1fc-43e9-85f4-7761fa6d8368" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="512" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="About" msprop:FriendlyName="About" msprop:DbColumnName="About" msprop:design-time-name="1d038728-6a44-4c25-8f39-d025b509d360" type="xs:string" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimTeacher" msprop:design-time-name="74834226-4ddc-41e2-9292-5d60f0d6fb01" msprop:FriendlyName="DimTeacher" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimTeacher">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TeacherKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="TeacherKey" msprop:DbColumnName="TeacherKey" msprop:design-time-name="8adf3e72-4063-4674-b7bf-36788060ee20" type="xs:long" />
+                  <xs:element name="TeacherId" msprop:FriendlyName="TeacherId" msprop:DbColumnName="TeacherId" msprop:design-time-name="af18f42f-1486-4083-8a83-19cb6ddb3c2e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TeacherName" msprop:FriendlyName="TeacherName" msprop:DbColumnName="TeacherName" msprop:design-time-name="7f557126-f6dd-4069-91c9-59fb4f723482" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="256" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NameEnglish" msprop:FriendlyName="NameEnglish" msprop:DbColumnName="NameEnglish" msprop:design-time-name="27dc1273-945c-47c3-ad47-076dc88fa5b0" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="256" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="JobTitle" msprop:FriendlyName="JobTitle" msprop:DbColumnName="JobTitle" msprop:design-time-name="32e810dd-be27-41a3-90c4-244747dd9ab2" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="512" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="OrganizationName" msprop:FriendlyName="OrganizationName" msprop:DbColumnName="OrganizationName" msprop:design-time-name="425f1e7e-00eb-48a8-a37e-4f657593dff7" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="512" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="About" msprop:FriendlyName="About" msprop:DbColumnName="About" msprop:design-time-name="0915799e-dcb5-4207-83cb-e1ab00504924" type="xs:string" minOccurs="0" />
+                  <xs:element name="ValidFromUtc" msprop:FriendlyName="ValidFromUtc" msprop:DbColumnName="ValidFromUtc" msprop:design-time-name="a5b95408-941c-4ede-9df2-01165c3d2e5f" type="xs:dateTime" />
+                  <xs:element name="ValidToUtc" msprop:FriendlyName="ValidToUtc" msprop:DbColumnName="ValidToUtc" msprop:design-time-name="45c9fd8b-9e2c-4316-9c3b-979e65a658dd" type="xs:dateTime" />
+                  <xs:element name="IsCurrent" msprop:FriendlyName="IsCurrent" msprop:DbColumnName="IsCurrent" msprop:design-time-name="3c287f52-0547-4d61-96f0-a3a2cf315619" type="xs:boolean" />
+                  <xs:element name="AttributeHash" msprop:FriendlyName="AttributeHash" msprop:DataSize="32" msprop:DbColumnName="AttributeHash" msprop:design-time-name="e8569376-a054-4b8f-ae42-b3235f16fe82" type="xs:base64Binary" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_DimUser" msprop:design-time-name="ba988b37-58e1-4701-b9fb-e5ec15f664d5" msprop:FriendlyName="DimUser" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="DimUser">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="UserKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="UserKey" msprop:DbColumnName="UserKey" msprop:design-time-name="c8e73211-5ed7-4e61-9549-dcdba7142c51" type="xs:long" />
+                  <xs:element name="UserId" msprop:FriendlyName="UserId" msprop:DbColumnName="UserId" msprop:design-time-name="e0e16c26-9050-46ff-b3a0-1d3c98463a07">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="UserName" msprop:FriendlyName="UserName" msprop:DbColumnName="UserName" msprop:design-time-name="e7938b1c-6c8f-4b79-8145-663ddf165efc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="256" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Gender" msprop:FriendlyName="Gender" msprop:DbColumnName="Gender" msprop:design-time-name="90f8c6af-6965-4e28-ac02-c144fb4a39ee" type="xs:short" minOccurs="0" />
+                  <xs:element name="SchoolText" msprop:FriendlyName="SchoolText" msprop:DbColumnName="SchoolText" msprop:design-time-name="65c6703d-068a-46d0-8144-24c26c990547" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="512" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="YearOfBirth" msprop:FriendlyName="YearOfBirth" msprop:DbColumnName="YearOfBirth" msprop:design-time-name="71226e10-ae9c-4afe-ac74-5aaa0dcf6bf2" type="xs:short" minOccurs="0" />
+                  <xs:element name="ValidFromUtc" msprop:FriendlyName="ValidFromUtc" msprop:DbColumnName="ValidFromUtc" msprop:design-time-name="78b6639c-74f6-45a3-b37d-6d7eb174c0b3" type="xs:dateTime" />
+                  <xs:element name="ValidToUtc" msprop:FriendlyName="ValidToUtc" msprop:DbColumnName="ValidToUtc" msprop:design-time-name="a9ef7d23-e9e8-4c13-b5de-8f20f8a0936f" type="xs:dateTime" />
+                  <xs:element name="IsCurrent" msprop:FriendlyName="IsCurrent" msprop:DbColumnName="IsCurrent" msprop:design-time-name="7bc1060a-554d-4d1e-9d23-ec74d6ddb9c2" type="xs:boolean" />
+                  <xs:element name="AttributeHash" msprop:FriendlyName="AttributeHash" msprop:DataSize="32" msprop:DbColumnName="AttributeHash" msprop:design-time-name="71e62d36-845c-4479-afd7-c0b144c4d9b7" type="xs:base64Binary" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_FactEnrollment" msprop:design-time-name="75b3f05e-bf5b-4c74-92fd-b67d7e69d4ec" msprop:FriendlyName="FactEnrollment" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="FactEnrollment">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EnrollmentFactKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="EnrollmentFactKey" msprop:DbColumnName="EnrollmentFactKey" msprop:design-time-name="a71290a0-1ce5-4368-9e05-e6c8b3daa77c" type="xs:long" />
+                  <xs:element name="BatchId" msprop:FriendlyName="BatchId" msprop:DbColumnName="BatchId" msprop:design-time-name="d0ae3b8a-eb33-4b60-953e-d53df3e443df">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SourceRecordId" msprop:FriendlyName="SourceRecordId" msprop:DbColumnName="SourceRecordId" msprop:design-time-name="b6decd5f-29d5-4166-9393-6e573c4e864b" type="xs:long" />
+                  <xs:element name="EventOrdinal" msprop:FriendlyName="EventOrdinal" msprop:DbColumnName="EventOrdinal" msprop:design-time-name="4ceab119-e50b-4459-9fe4-965e7f5f2927" type="xs:int" />
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="73102433-cc3b-415a-87c5-871f6b45205c" type="xs:int" />
+                  <xs:element name="EventDateTime" msprop:FriendlyName="EventDateTime" msprop:DbColumnName="EventDateTime" msprop:design-time-name="57f21d40-3ff9-4fad-8f87-fa8e7fd9f190" type="xs:dateTime" />
+                  <xs:element name="UserKey" msprop:FriendlyName="UserKey" msprop:DbColumnName="UserKey" msprop:design-time-name="9d371de6-9162-4f37-b15a-83c508562250" type="xs:long" />
+                  <xs:element name="CourseKey" msprop:FriendlyName="CourseKey" msprop:DbColumnName="CourseKey" msprop:design-time-name="e4be0f36-feec-4b2c-b613-3c54e0fec8f2" type="xs:long" />
+                  <xs:element name="EnrollmentCount" msprop:FriendlyName="EnrollmentCount" msprop:DbColumnName="EnrollmentCount" msprop:design-time-name="28df86f0-6561-40c7-a95c-f226ed68f748" type="xs:unsignedByte" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_FactProblemSubmission" msprop:design-time-name="49683c1c-6ef8-4aa7-8669-6df71b43362a" msprop:FriendlyName="FactProblemSubmission" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="FactProblemSubmission">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProblemSubmissionFactKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ProblemSubmissionFactKey" msprop:DbColumnName="ProblemSubmissionFactKey" msprop:design-time-name="26713d70-5c57-46fe-90dd-b1a6e1065849" type="xs:long" />
+                  <xs:element name="BatchId" msprop:FriendlyName="BatchId" msprop:DbColumnName="BatchId" msprop:design-time-name="b608bfd7-81c2-42a4-8190-ec91ff9944f6">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SourceRecordId" msprop:FriendlyName="SourceRecordId" msprop:DbColumnName="SourceRecordId" msprop:design-time-name="23cc1525-8320-406b-b293-35e4bdcef692" type="xs:long" />
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="4e372c68-b703-4c74-9a6e-417d24ccd4af" type="xs:int" />
+                  <xs:element name="SubmitTime" msprop:FriendlyName="SubmitTime" msprop:DbColumnName="SubmitTime" msprop:design-time-name="5800d03a-0f08-47a4-b833-36b531d408c6" type="xs:dateTime" />
+                  <xs:element name="UserKey" msprop:FriendlyName="UserKey" msprop:DbColumnName="UserKey" msprop:design-time-name="70e75c92-d0c0-448f-9b3c-f3d1d9a1bbc0" type="xs:long" />
+                  <xs:element name="ProblemKey" msprop:FriendlyName="ProblemKey" msprop:DbColumnName="ProblemKey" msprop:design-time-name="e819f5b5-ed8c-4c57-828f-c301cc58f8a5" type="xs:long" />
+                  <xs:element name="IsCorrect" msprop:FriendlyName="IsCorrect" msprop:DbColumnName="IsCorrect" msprop:design-time-name="b9ad299c-a79a-404e-8d28-1350fe317c37" type="xs:boolean" />
+                  <xs:element name="Attempts" msprop:FriendlyName="Attempts" msprop:DbColumnName="Attempts" msprop:design-time-name="713d80f7-7d24-43f0-ace4-15951ea5becf" type="xs:int" />
+                  <xs:element name="Score" msprop:FriendlyName="Score" msprop:DbColumnName="Score" msprop:design-time-name="accbf24c-c967-42c2-bf16-6c8806e4b3a4" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="SubmissionCount" msprop:FriendlyName="SubmissionCount" msprop:DbColumnName="SubmissionCount" msprop:design-time-name="6f1b7c59-bad4-4c2e-9b74-16de16a41503" type="xs:unsignedByte" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_FactVideoSegment" msprop:design-time-name="0353a063-253a-4580-b25c-5906d3adb533" msprop:FriendlyName="FactVideoSegment" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="FactVideoSegment">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="VideoSegmentFactKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="VideoSegmentFactKey" msprop:DbColumnName="VideoSegmentFactKey" msprop:design-time-name="08f3ed3a-eed0-43ef-99d3-23eb032ab22e" type="xs:long" />
+                  <xs:element name="BatchId" msprop:FriendlyName="BatchId" msprop:DbColumnName="BatchId" msprop:design-time-name="8c9fc10b-c2df-4933-81b7-78cfed546a64">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SourceRecordId" msprop:FriendlyName="SourceRecordId" msprop:DbColumnName="SourceRecordId" msprop:design-time-name="c46397b8-6c60-49d8-8ebf-41d760a8c991" type="xs:long" />
+                  <xs:element name="SequenceIndex" msprop:FriendlyName="SequenceIndex" msprop:DbColumnName="SequenceIndex" msprop:design-time-name="5ca18262-4fea-486c-8d90-075a48076d76" type="xs:int" />
+                  <xs:element name="SegmentIndex" msprop:FriendlyName="SegmentIndex" msprop:DbColumnName="SegmentIndex" msprop:design-time-name="c20e1bf8-cb97-4836-9bfa-705c53cc0df6" type="xs:int" />
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="b96dfcf7-e92c-4a00-aa1e-6d451a6ae636" type="xs:int" />
+                  <xs:element name="EventTimeUtc" msprop:FriendlyName="EventTimeUtc" msprop:DbColumnName="EventTimeUtc" msprop:design-time-name="5300a4c4-8d4d-4742-90d7-909f5e85678d" type="xs:dateTime" />
+                  <xs:element name="UserKey" msprop:FriendlyName="UserKey" msprop:DbColumnName="UserKey" msprop:design-time-name="c8fc2946-2ec9-4bd8-8b6d-8c5d87803eff" type="xs:long" />
+                  <xs:element name="ResourceKey" msprop:FriendlyName="ResourceKey" msprop:DbColumnName="ResourceKey" msprop:design-time-name="a86d784c-70a5-4eca-9731-fb696e40645f" type="xs:long" />
+                  <xs:element name="StartPoint" msprop:FriendlyName="StartPoint" msprop:DbColumnName="StartPoint" msprop:design-time-name="3c34ff45-d5a8-487c-8965-57342f8fe866" type="xs:double" />
+                  <xs:element name="EndPoint" msprop:FriendlyName="EndPoint" msprop:DbColumnName="EndPoint" msprop:design-time-name="3c71c93a-11cd-4871-b1d3-89438024cae0" type="xs:double" />
+                  <xs:element name="Speed" msprop:FriendlyName="Speed" msprop:DbColumnName="Speed" msprop:design-time-name="a583aff4-52fe-4f7a-9fac-64fc5cc8a30e" type="xs:double" />
+                  <xs:element name="SegmentCount" msprop:FriendlyName="SegmentCount" msprop:DbColumnName="SegmentCount" msprop:design-time-name="ed9b811a-46e0-457b-af7f-ac575ff93f76" type="xs:unsignedByte" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="gold_BridgeCourseField" msprop:design-time-name="c60b1953-bf4f-4bf2-9134-5815cd8e6b32" msprop:FriendlyName="BridgeCourseField" msprop:TableType="Table" msprop:DbSchemaName="gold" msprop:DbTableName="BridgeCourseField">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CourseKey" msprop:FriendlyName="CourseKey" msprop:DbColumnName="CourseKey" msprop:design-time-name="c5a7764e-0809-4a9c-9e46-81eb46333623" type="xs:long" />
+                  <xs:element name="FieldKey" msprop:FriendlyName="FieldKey" msprop:DbColumnName="FieldKey" msprop:design-time-name="2e20918c-3089-4e47-8677-6439828c34b0" type="xs:long" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_BridgeCourseProblem" />
+          <xs:field xpath="CourseKey" />
+          <xs:field xpath="ProblemKey" />
+        </xs:unique>
+        <xs:unique name="gold_BridgeCourseResource_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_BridgeCourseResource" />
+          <xs:field xpath="CourseKey" />
+          <xs:field xpath="ResourceKey" />
+        </xs:unique>
+        <xs:unique name="gold_BridgeCourseSchool_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_BridgeCourseSchool" />
+          <xs:field xpath="CourseKey" />
+          <xs:field xpath="SchoolKey" />
+        </xs:unique>
+        <xs:unique name="gold_BridgeCourseTeacher_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_BridgeCourseTeacher" />
+          <xs:field xpath="CourseKey" />
+          <xs:field xpath="TeacherKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimCourse_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimCourse" />
+          <xs:field xpath="CourseKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimDate_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimDate" />
+          <xs:field xpath="DateKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimField_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimField" />
+          <xs:field xpath="FieldKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimProblem_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimProblem" />
+          <xs:field xpath="ProblemKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimResource_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimResource" />
+          <xs:field xpath="ResourceKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimSchool_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimSchool" />
+          <xs:field xpath="SchoolKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimTeacher_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimTeacher" />
+          <xs:field xpath="TeacherKey" />
+        </xs:unique>
+        <xs:unique name="gold_DimUser_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_DimUser" />
+          <xs:field xpath="UserKey" />
+        </xs:unique>
+        <xs:unique name="gold_FactEnrollment_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_FactEnrollment" />
+          <xs:field xpath="EnrollmentFactKey" />
+        </xs:unique>
+        <xs:unique name="gold_FactProblemSubmission_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_FactProblemSubmission" />
+          <xs:field xpath="ProblemSubmissionFactKey" />
+        </xs:unique>
+        <xs:unique name="gold_FactVideoSegment_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_FactVideoSegment" />
+          <xs:field xpath="VideoSegmentFactKey" />
+        </xs:unique>
+        <xs:unique name="gold_BridgeCourseField_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//gold_BridgeCourseField" />
+          <xs:field xpath="CourseKey" />
+          <xs:field xpath="FieldKey" />
+        </xs:unique>
+        <xs:keyref name="FK_gold_BridgeCourseField_Course" refer="gold_DimCourse_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseField" />
+          <xs:field xpath="CourseKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseField_Field" refer="gold_DimField_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseField" />
+          <xs:field xpath="FieldKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactVideoSegment_Date" refer="gold_DimDate_Constraint1">
+          <xs:selector xpath=".//gold_FactVideoSegment" />
+          <xs:field xpath="DateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactVideoSegment_Resource" refer="gold_DimResource_Constraint1">
+          <xs:selector xpath=".//gold_FactVideoSegment" />
+          <xs:field xpath="ResourceKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactVideoSegment_User" refer="gold_DimUser_Constraint1">
+          <xs:selector xpath=".//gold_FactVideoSegment" />
+          <xs:field xpath="UserKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactProblemSubmission_Date" refer="gold_DimDate_Constraint1">
+          <xs:selector xpath=".//gold_FactProblemSubmission" />
+          <xs:field xpath="DateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactProblemSubmission_Problem" refer="gold_DimProblem_Constraint1">
+          <xs:selector xpath=".//gold_FactProblemSubmission" />
+          <xs:field xpath="ProblemKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactProblemSubmission_User" refer="gold_DimUser_Constraint1">
+          <xs:selector xpath=".//gold_FactProblemSubmission" />
+          <xs:field xpath="UserKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactEnrollment_Course" refer="gold_DimCourse_Constraint1">
+          <xs:selector xpath=".//gold_FactEnrollment" />
+          <xs:field xpath="CourseKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactEnrollment_User" refer="gold_DimUser_Constraint1">
+          <xs:selector xpath=".//gold_FactEnrollment" />
+          <xs:field xpath="UserKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_FactEnrollment_Date" refer="gold_DimDate_Constraint1">
+          <xs:selector xpath=".//gold_FactEnrollment" />
+          <xs:field xpath="DateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseTeacher_Course" refer="gold_DimCourse_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseTeacher" />
+          <xs:field xpath="CourseKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseTeacher_Teacher" refer="gold_DimTeacher_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseTeacher" />
+          <xs:field xpath="TeacherKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseSchool_Course" refer="gold_DimCourse_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseSchool" />
+          <xs:field xpath="CourseKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseSchool_School" refer="gold_DimSchool_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseSchool" />
+          <xs:field xpath="SchoolKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseResource_Course" refer="gold_DimCourse_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseResource" />
+          <xs:field xpath="CourseKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseResource_Resource" refer="gold_DimResource_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseResource" />
+          <xs:field xpath="ResourceKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseProblem_Problem" refer="gold_DimProblem_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseProblem" />
+          <xs:field xpath="ProblemKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_gold_BridgeCourseProblem_Course" refer="gold_DimCourse_Constraint1">
+          <xs:selector xpath=".//gold_BridgeCourseProblem" />
+          <xs:field xpath="CourseKey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <DSV_OnlineCourse xmlns="" />
+  </Schema>
+</DataSourceView>
