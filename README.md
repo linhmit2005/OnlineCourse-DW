@@ -98,11 +98,21 @@ OnlineCourseDW/sql/run_history_silver_to_gold.sql
   ```bash
   streamlit run OnlineCourseOLTP/web_demo/app.py
   ```
+- Thao tác tạo / cập nhật dữ liệu trên web
+- Lên cổng Web UI của Airflow tại http://localhost:8080 và ấn Trigger DAG để xem ngay cách luồng dữ liệu hoạt động mà không phải chờ cuối ngày.
+
+*Chú ý: Nếu không dùng Apache Airflow thì có thể xem cách dữ liệu hàng ngày được đẩy vào kho bằng cách chạy thủ công theo thứ tự:
+   ```bash
+   python OnlineCourseOLTP/scripts/extract.py
+   python OnlineCourseDW/scripts/load_bronze.py 
+   EXEC silver.usp_Transform_Bronze_To_Silver @BatchId = N'<BATCH_ID_VUA_NAP>';
+   EXEC gold.usp_Transform_Silver_To_Gold @BatchId = N'<BATCH_ID_VUA_NAP>';
+   ```
 
 ## 6. Danh sách thành viên & Phân công nhiệm vụ
 | STT | Họ và tên | Mã sinh viên | Nhiệm vụ chính |
 | :---: | :--- | :---: | :--- |
 | 1 | Vũ Thu Huyền | B23DCKD031 | Xây dựng luồng trích xuất dữ liệu lịch và dữ liệu tăng trưởng (CDC/OLTP, clickstream). Thiết kế, làm sạch và chuẩn hóa dữ liệu từ tầng Bronze sang tầng Silver trên SQL Server. Kiểm tra chất lượng dữ liệu đầu vào trước khi nạp kho. Tham gia viết báo cáo.|
-| 2 | Nguyễn Thị Ngọc Linh | B23DCKD037 | Tìm nguồn dữ liệu. Xây dựng, triển khai và khai thác khối đa chiều SSAS. Thiết kế hệ thống View báo cáo và xây dựng Dashboard trực quan trên Streamlit. Thực hiện đối chiếu số liệu, kiểm chứng tính nhất quán giữa SSAS Cube và Streamlit. Tham gia viết báo cáo và trình bày cuối kỳ.|
+| 2 | Nguyễn Thị Ngọc Linh | B23DCKD037 | Thiết kế kiến trúc tổng thể hệ thống kho dữ liệu và ứng dụng. Tìm nguồn dữ liệu. Xây dựng, triển khai và khai thác khối đa chiều SSAS. Thiết kế hệ thống View báo cáo và xây dựng Dashboard trực quan trên Streamlit. Thực hiện đối chiếu số liệu, kiểm chứng tính nhất quán giữa SSAS Cube và Streamlit. Tham gia viết báo cáo và trình bày cuối kỳ.|
 | 3 | Nguyễn Thị Lương | B23DCKD040 | Thiết kế và triển khai mô hình đa chiều tầng Gold (lược đồ Chòm sao, SCD Type 2, các bảng cầu Bridge). Xây dựng và lập lịch tự động hóa luồng ETL định kỳ bằng Apache Airflow. Tích hợp tự động hóa bước cập nhật khối đa chiều. Tham gia viết báo cáo.|
-| 4 | Phan Văn Pháp | B23DCKD049 | Thiết kế kiến trúc tổng thể hệ thống kho dữ liệu và ứng dụng. Xây dựng CSDL nguồn và kịch bản sinh dữ liệu phát sinh. Phát triển các chức năng Website nghiệp vụ (đăng ký khóa học, xem bài giảng, nộp bài tập). Tham gia viết báo cáo.|
+| 4 | Phan Văn Pháp | B23DCKD049 | Xây dựng CSDL nguồn và kịch bản sinh dữ liệu phát sinh. Phát triển các chức năng Website nghiệp vụ (đăng ký khóa học, xem bài giảng, nộp bài tập). Tham gia viết báo cáo.|
